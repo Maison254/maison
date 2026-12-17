@@ -1755,5 +1755,33 @@
     }
    ]
   }
- ]
+ ],
+ "specials": {
+  "matin": [
+   "Poached Pear Pancakes",
+   "French Omelette"
+  ],
+  "light": [
+   "Croque Madame",
+   "Croque Monsieur"
+  ],
+  "apero": [
+   "Framboise Spritz",
+   "Bleu et Violet"
+  ],
+  "dark": [
+   "Beef Bourguignon",
+   "Steak Frites"
+  ]
+ },
+ "pairings": {
+  "Maison Breakfast": "Orange Juice",
+  "Smoked Salmon": "Grapefruit & Orange Juice",
+  "Poached Pear Pancakes": "Café au Lait",
+  "Croque Monsieur": "Classic Lemonade",
+  "Steak Frites": "Bleu et Violet",
+  "Beef Bourguignon": "Hibiscus et Gingembre",
+  "Sole Meunière": "Pamplemousse",
+  "Spicy Baked Camembert": "Framboise Spritz"
+ }
 }
